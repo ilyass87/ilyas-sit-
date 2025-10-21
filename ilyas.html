@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ilyass Portfolio — مصمم مواقع ويب مغربي</title>
+
+  <!-- Google Site Verification -->
+  <meta name="google-site-verification" content="googlef1147bdc61cc77a2" />
+
+  <meta name="description" content="موقع شخصي لعرض مشاريع إلياس الروين في تصميم مواقع ويب احترافية.">
+  <style>
+    :root {
+      --bg: #0f1724; --card: #111827; --accent: #3b82f6; --muted: #9ca3af; --radius: 14px;
+      font-family: 'Tajawal', sans-serif;
+    }
+    body {margin:0; background:var(--bg); color:white; line-height:1.6;}
+    a {color:var(--accent); text-decoration:none;}
+    header {display:flex; justify-content:space-between; align-items:center; padding:20px; background:#1e293b;}
+    .logo {font-size:22px; font-weight:700;}
+    nav a {margin-inline:10px; color:var(--muted);}
+    nav a:hover {color:var(--accent);}
+
+    .section {max-width:1100px; margin:auto; padding:40px 20px;}
+    .card {background:var(--card); border-radius:var(--radius); padding:20px; margin-top:20px;}
+    h1,h2,h3 {margin-top:0;}
+
+    .projects {display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:18px;}
+    .project {background:rgba(255,255,255,0.03); border-radius:var(--radius); padding:14px;}
+    .project a {display:block; margin-top:6px;}
+
+    form {display:flex; flex-direction:column; gap:10px;}
+    input, textarea {padding:10px; border:none; border-radius:var(--radius); background:#1f2937; color:white;}
+    button {padding:10px 14px; border:none; border-radius:var(--radius); background:var(--accent); color:white; font-weight:bold; cursor:pointer;}
+    button:hover {opacity:0.9;}
+
+    footer {text-align:center; color:var(--muted); padding:20px; background:#1e293b; margin-top:40px;}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Ilyass Design</div>
+    <nav>
+      <a href="#about">عنّي</a>
+      <a href="#projects">المشاريع</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </header>
+
+  <section class="section" id="about">
+    <h1>مرحباً! أنا إلياس الروين 👋</h1>
+    <p>مصمم مواقع ويب مغربي متخصص في إنشاء مواقع سريعة وجميلة للمقاولات الصغيرة والحرفيين والمستقلين. هدفي هو نساعدك تكون عندك واجهة رقمية احترافية بثمن مناسب.</p>
+    <a href="#projects" style="display:inline-block;background:var(--accent);color:white;padding:10px 14px;border-radius:var(--radius);margin-top:10px;">شوف المشاريع ↓</a>
+  </section>
+
+  <section class="section" id="projects">
+    <h2>مشاريعي</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>🧰 موقع خدمات — Ilyass Services</h3>
+        <p>قالب جاهز للمقاولين والحرفيين (سباكة، كهرباء، حلاقة...).</p>
+        <a href="#" target="_blank">مشاهدة الموقع</a>
+      </div>
+      <div class="project">
+        <h3>🍞 موقع مخبزة — Pain Maison</h3>
+        <p>موقع بسيط يعرض أنواع الخبز بالخميرة البلدية وصور المنتجات.</p>
+        <a href="#" target="_blank">مشاهدة الموقع</a>
+      </div>
+      <div class="project">
+        <h3>💇‍♂️ موقع صالون — Chic Style</h3>
+        <p>عرض الخدمات مع نظام حجز بسيط واتصال مباشر عبر واتساب.</p>
+        <a href="#" target="_blank">مشاهدة الموقع</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <h2>تواصل معي</h2>
+    <p>إذا عجبك الشغل ديالي وبغيتي موقع خاص بيك، راسلني 👇</p>
+    <div class="card">
+      <form onsubmit="event.preventDefault(); alert('تم إرسال الرسالة بنجاح!')">
+        <input type="text" placeholder="الإسم" required>
+        <input type="email" placeholder="البريد الإلكتروني أو الهاتف" required>
+        <textarea rows="4" placeholder="الرسالة" required></textarea>
+        <button type="submit">إرسال</button>
+      </form>
+      <p style="margin-top:10px;">أو تواصل مباشرة عبر <a href="https://wa.me/212600000000" target="_blank">واتساب</a></p>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Ilyass Design — صنع بفخر في المغرب 🇲🇦
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
